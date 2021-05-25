@@ -68,8 +68,10 @@ _Design a semi-automatic robot which plays the different music. The size of the 
 |sl.no|	Functions|
 |-----|----------|
 |1|	There should be an indicator after completion of the song|
-|2|	The bot should play jaltarang|
+|2|	The bot should play jaltarang insrument|
+|3|Select the tunes|
+|4|Control the bot|
 
 **Problem Definition version 1.3:-**
 
-_Design a semi-automatic musical bot that plays jaltarang instrument and produces different tunes ,it should have the options to change the tunes and increase or decrease the volume of the music. The bot should be movable and user-friendly. The bot and the instrument should be separate.The size of the bot should be 2ft * 2ft and weight should be less than 5kg. It should not exceed Rs. 4000 and should continuously work for one hour. The jaltarang instrument consists of 7 to 8 ceramic cups and 2 cane sticks.The bot should be elecrically operated.The bot should have an indicator after the completion of the song_.
+_Design a semi-automatic musical bot that plays jaltarang instrument and produces different tunes ,it should have the options to change the tunes and increase or decrease the volume of the music. The bot should be movable and user-friendly. The bot and the instrument should be separate.The size of the bot should be 2ft * 2ft and weight should be less than 5kg. It should not exceed Rs. 4000 and should continuously work for one hour. The jaltarang instrument consists of 7 to 8 ceramic cups and 2 cane sticks.The bot should be elecrically operated.The bot should have an indicator after the completion of the song and the user should select the tunes_.
