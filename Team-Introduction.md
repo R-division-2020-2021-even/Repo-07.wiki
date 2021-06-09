@@ -1,7 +1,7 @@
 # ENGINEERING EXPLORATION
 ## Student Information
 
-|sl.no |Student name |Roll no|
+|sl.no |Student name |Roll no| 
 |------|-------------|-------|
 |1|Sahana Ankad|1858|
 |2|Shreya Sankannavar|1855|
