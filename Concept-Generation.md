@@ -54,4 +54,4 @@
 |indicate after completing the tune|	Neopixel	|Beep	|LED Light|	piezo|
 |Working on the input	|IR sensor	|Sliding switch	|Push button	|IR remote|
 
-	
+![](https://xp.io/storage/Us5ooLO.png)
