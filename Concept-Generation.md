@@ -1,19 +1,19 @@
 #  A. Functions Established
 
-|Sl.No	|Functions from User Perspective	|Functions from Designer perspective|
-|-------|---------------------------------------|-----------------------------------|
-|1|	Pay jaltarang|	Hold the sticks|
-|2	|Select the tunes|	Sense the cup|
-|3|	Control the bot	|rotate the bot by required angle|
-|4|	Handle sticks and cups|	Move stick up and down|
-|5|		|Strike the cups|
-|6|		|Display the tunes|
-|7|		|accept the user's  input|
-|8|		|play the tune|
-|9|		|indicate after completing the tune|
-|10|		|option to on and off the bot|
-|11|		|Water level in the cups|
-|12|		|Bot hits one cup at a time|
+|Sl.No|	Functions from User Perspective	|Functions from Designer perspective|
+|-----|---------------------------------|-----------------------------------|
+|1|	Select the tunes	|Display the tunes|
+|2	|	|accept the user's  input|
+|3|	Play the tunes|	Hold the sticks|
+|4	|	|Movement of stick up and down|
+|5	|	|Strike the cups|
+|6|	Handle cups|	Sense the cup|
+|7|		|Water level in the cups|
+|8|	Control the bot|	option to on and off the bot|
+|9	|	|rotate the bot by required angle|
+|10|	|Bot hits one cup at a time|
+|11	|	|indicate after completing the tune|
+		
 
 # B. Function Tree
 
@@ -54,4 +54,7 @@
 |indicate after completing the tune|	Neopixel	|Beep	|LED Light|	piezo|
 |Working on the input	|IR sensor	|Sliding switch	|Push button	|IR remote|
 
-![](https://xp.io/storage/UsKi59S.png)
+![](https://xp.io/storage/12KiyI1p.jpg)
+![](https://xp.io/storage/12KmaZ0c.jpg)
+![](https://xp.io/storage/12KppDIW.jpg)
+![](https://xp.io/storage/12KrYMwL.jpg)
