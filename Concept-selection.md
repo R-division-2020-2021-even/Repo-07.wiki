@@ -3,7 +3,7 @@
 ![](https://xp.io/storage/18hzma5E.png)
 
 
-# B. Function Clustring
+# B. Function Clustering
 
 							
 |User's input	|	Handle sticks	|	Handle cups	|	casing|
@@ -22,3 +22,6 @@
 |3	|Handle sticks|
 |4|casing|
 
+## Interaction Details
+
+![](https://xp.io/storage/18ruR7Dy.png)
