@@ -26,7 +26,7 @@
 						
 # C. Morphological Chart
 
-![](https://xp.io/storage/18meyyDa.png)![](https://xp.io/storage/18lUh2tq.png)![](https://xp.io/storage/18lXOSJt.png)![](https://xp.io/storage/18m0eqKs.png)![](https://xp.io/storage/18m2sHWb.png)
+![](https://xp.io/storage/18UmT2HF.png)![](https://xp.io/storage/18lUh2tq.png)![](https://xp.io/storage/18lXOSJt.png)![](https://xp.io/storage/18m0eqKs.png)![](https://xp.io/storage/18m2sHWb.png)
 
 # D. Concepts
 
@@ -45,5 +45,5 @@
 
 ![](https://xp.io/storage/12KiyI1p.jpg)
 ![](https://xp.io/storage/12KmaZ0c.jpg)
-![](https://xp.io/storage/12KppDIW.jpg)
+![](https://xp.io/storage/18TKNOjP.png)
 ![](https://xp.io/storage/12KrYMwL.jpg)
