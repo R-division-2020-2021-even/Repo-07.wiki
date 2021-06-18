@@ -1,6 +1,6 @@
 # A. Pugh Chart
 
-![](https://xp.io/storage/UsxKI4s.png)
+![](https://xp.io/storage/18hzma5E.png)
 
 
 # B. Function Clustring
