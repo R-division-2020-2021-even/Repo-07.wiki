@@ -1,4 +1,4 @@
-``#  A. Functions Established
+#  A. Functions Established
 
 |Sl.No|	Functions from User Perspective	|Functions from Designer perspective|
 |-----|---------------------------------|-----------------------------------|
