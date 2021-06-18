@@ -26,18 +26,6 @@
 						
 # C. Morphological Chart
 
-|Subfunctions|	Means 1	|Means 2|	Means 3	|Means 4|
-|------------|----------|-------|---------------|-------|
-|Display the tunes|	Spectrum Display|LCD 16*2|	LED Display|	7 segment display|
-|accept the user's  input|	Keyboard	|IR remote|	Push Button|	Touch screen|
-|Hold the sticks	|Robotic arm|	Scissor arm|	Mini Grabber arm|	Curtain Holder mechanism|
-|Movement of stick up and down	|pololu simple motor controller|	breadboard	|Arduino Uno R3|	Micro:bit|
-|Strike the cups|	Control over playing the music	|Movement of the motor	|Control over the sticks|	Pendulum system|
-|Sense the cup|	PIR sensor|	IR sensor|	Color sensor	|LDR (Light sensor)|
-|option to on and off the bot|	DIP switch DPST |	Physical buttons|	Servo switch|	IR mini remote or RF mini remote|
-|rotate the bot by required angle	|Stepper motor	|Gear motor|	DC motor with encoder	|Servo motor|
-|indicate after completing the tune|	beep	|LED light	|piezo	|Neo pixel|
-|Working on the input|	Push Button|	Slideswitch|	IR remote	|IR  sensor|
 
 # D. Concepts
 
