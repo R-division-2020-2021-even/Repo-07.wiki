@@ -40,7 +40,7 @@
 |option to on and off the bot	|IR mini remote or RF mini remote|	Physical button	|Servo switch	|DIP switch DPST |
 |rotate the bot by required angle|	Gear motor|	 Servo motor	|stepper motor	|DC motor with encoder|
 |indicate after completing the tune|	Neopixel	|Beep	|LED Light|	piezo|
-|Working on the input	|IR sensor	|Sliding switch	|Push button	|IR remote|
+|Working on the input	|IR sensor	|Sliding switch	|Push button	![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.shenzhen2u.com%2Fimage%2Fcache%2Fcatalog%2FButtons%2FMini%2520Push%2520Button%2520Switch-500x500.jpg&imgrefurl=https%3A%2F%2Fwww.shenzhen2u.com%2FMini-Push-Button-Switch&tbnid=jfX0CNvq3zx8KM&vet=1&docid=RXSxYIoQrPHT9M&w=500&h=500&source=sh%2Fx%2Fim)|IR remote|
 
 ![](https://xp.io/storage/12KiyI1p.jpg)
 ![](https://xp.io/storage/12KmaZ0c.jpg)
