@@ -22,6 +22,9 @@
 |3	|Handle sticks|
 |4|casing|
 
+## justifications
+![](https://xp.io/storage/1a8JPfcr.png)
+
 ## Interaction Details
 
 ![](https://xp.io/storage/18ruR7Dy.png)
