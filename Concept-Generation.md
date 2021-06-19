@@ -47,9 +47,12 @@
 
 Conceptual Design 1:
 ![](https://xp.io/storage/12KiyI1p.jpg)
+
 Conceptual Design 2:
 ![](https://xp.io/storage/12KmaZ0c.jpg)
+
 Conceptual Design 3:
 ![](https://xp.io/storage/18TKNOjP.png)
+
 Conceptual Design 4:
 ![](https://xp.io/storage/12KrYMwL.jpg)
