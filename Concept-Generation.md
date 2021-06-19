@@ -43,6 +43,8 @@
 |indicate after completing the tune|	Neopixel	|Beep	|LED Light|	piezo|
 |Working on the input	|IR sensor	|Sliding switch	|Push button	|IR remote|
 
+#  Concept Generation
+
 ![](https://xp.io/storage/12KiyI1p.jpg)
 ![](https://xp.io/storage/12KmaZ0c.jpg)
 ![](https://xp.io/storage/18TKNOjP.png)
