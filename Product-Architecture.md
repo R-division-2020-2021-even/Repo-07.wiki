@@ -1,4 +1,4 @@
-# B. Function Clustering
+#  Function Clustering
 
 							
 |User's input	|	Handle sticks	|	Handle cups	|	casing|
@@ -16,3 +16,7 @@
 |2	|Handle cups|
 |3	|Handle sticks|
 |4|casing|
+
+## Interaction Details
+
+![](https://xp.io/storage/1fREr5m9.png)
