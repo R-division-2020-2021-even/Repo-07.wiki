@@ -35,14 +35,13 @@ A school in Hubballi wishes to set up a musical instruments room. To build craze
 |Sl.no	|Objectives|
 |-------|----------|
 |1|	The bot should be user-friendly|
-|2|	The bot should have the option change the music|
-|3|	The bot and jaltarang instrument should be separate|
-|4|	The bot is should be movable|
-|5|     The bot operates using the battery|
+|2|	The bot and jaltarang instrument should be separate|
+|3|	The bot is should be movable|
+
 
 **Problem Definition version 1.1:-**
 
-_Design a musical bot that plays jaltarang instrument using battery .The bot should be movable and user-friendly. The bot and the instrument should be separate ._
+_Design a musical bot that plays jaltarang instrument .The bot should be movable and user-friendly. The bot and the instrument should be separate ._
 
 ## 1.4 Identify constraints
 
@@ -67,7 +66,8 @@ _Design a robot which plays the different music using battery. The size of the b
 |2|	The bot should play jaltarang insrument|
 |3|     Select the tunes|
 |4|     Control the bot|
-|5|     Play the music with different light effects|
+|5|	The bot should have the option change the music|
+|6|     The bot operates using the battery|
 
 **Problem Definition version 1.3:-**
 
