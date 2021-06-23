@@ -1,6 +1,6 @@
 # A. Pugh Chart
 
-![](https://xp.io/storage/18hzma5E.png)
+![](https://xp.io/storage/1fRs6BnJ.png)
 
 
 # B. Function Clustering
@@ -27,4 +27,4 @@
 
 ## Interaction Details
 
-![](https://xp.io/storage/18ruR7Dy.png)
+![](https://xp.io/storage/1fREr5m9.png)
