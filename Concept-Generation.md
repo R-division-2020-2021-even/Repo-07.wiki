@@ -47,7 +47,7 @@
 
 Conceptual Design 1:
 (Shreya)
-![](https://xp.io/storage/1fMG7bM9.png)
+![](https://xp.io/storage/1oYtUxA6.png)
 
 Conceptual Design 2:
 (Kartik)
