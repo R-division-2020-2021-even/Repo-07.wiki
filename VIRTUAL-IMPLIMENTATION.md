@@ -1,13 +1,15 @@
 # BILL OF MATERIALS
 ## Jaltarang bot
-|SL.NO|Part Name|Material with which it is made|Specifications|Quantity required|cost|Total cost|
+|SL.NO|Parts Name|Material with which it is made|Specifications|Quantity required|cost in Rs|Total cost in Rs|
 |-----|---------|------------------------------|--------------|-----------------|----|----------|
-|1|Dc geared motor|-|10 rpm|1|200|-|
-|2|Servo motor|-|MG995|1|706|-|
+|1|Dc geared motor|-|10 rpm at 12V|1|200|-|
+|2|Servo motor|-|SG90 of 12V|2|706|-|
 |3|L clamps|Metal|-|2|474|-|
 |4|Aurdino|-|UNO R3|1|780|-|
 |5|IR sensor|-|-|1|80|-|
-|6|Cylindrical disc|Acrylic sheet|5cm diameter & 2cm height|1|270|-|
-|7|Box|Acrylic sheet|2cm width & 8cm height|1|270|-|
-|8|Base|Wood|5cm height & 3cm thick|1|214|-|
-|9|-|-|-|-|-|2991|
+|6|LCD Display|-|JHD162A|1|229|-|
+|7|Physical Button|Fyber|-|1|20|-|
+|8|Cylindrical disc|Acrylic sheet|5cm diameter & 2cm Thick|1|270|-|
+|9|Box|Acrylic sheet|13cm Length, 5cm Breadth, 8cm Thickness & 4.9cm Depth |1|270|-|
+|10|Base|Wood|10cm side,10cm side & 2cm thick|1|214|-|
+|11|-|-|-|-|-|3243|
