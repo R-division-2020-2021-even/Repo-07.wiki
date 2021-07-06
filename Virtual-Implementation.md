@@ -9,7 +9,10 @@
 |5|IR sensor|-|-|1|80|-|
 |6|LCD Display|-|JHD162A|1|229|-|
 |7|Physical Button|Fyber|-|1|20|-|
-|8|Cylindrical disc|Acrylic sheet|5cm diameter & 2cm thick|1|270|-|
-|9|Box|Acrylic sheet|13cm Length, 5cm Breadth, 8cm Thickness & 4.9cm Depth |1|270|-|
-|10|Base|Wood|Square wood of 10cm side  & 2cm thick|1|214|-|
-|11|-|-|-|-|-|3243|
+|8|Cups|Ceramic|-|8|700|-|
+|9|Cylindrical disc|Acrylic sheet|5cm diameter & 2cm thick|1|270|-|
+|10|Box|Acrylic sheet|13cm Length, 5cm Breadth, 8cm Thickness & 4.9cm Depth |1|270|-|
+|11|Base|Wood|Square wood of 10cm side  & 2cm thick|1|214|-|
+|12|Nuts and Bolts|Metal|-|8|180|-|
+|13|Wires|-|-|3wires of 1m long|90|-|
+|14|-|-|-|-|-|4213|
