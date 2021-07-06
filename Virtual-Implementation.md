@@ -10,9 +10,10 @@
 |6|LCD Display|-|JHD162A|1|229|-|
 |7|Physical Button|Fyber|-|1|20|-|
 |8|Cups|Ceramic|-|8|700|-|
-|9|Cylindrical disc|Acrylic sheet|5cm diameter & 2cm thick|1|270|-|
-|10|Box|Acrylic sheet|13cm Length, 5cm Breadth, 8cm Thickness & 4.9cm Depth |1|270|-|
-|11|Base|Wood|Square wood of 10cm side  & 2cm thick|1|214|-|
-|12|Nuts and Bolts|Metal|-|12 of M6- 4, M8-2, M10-2|180|-|
-|13|Wires|-|-|3wires of 1m long|90|-|
-|14|-|-|-|-|-|4213|
+|9|Sticks|Wood|-|2|50|-|
+|10|Cylindrical disc|Acrylic sheet|15cm diameter & 2cm thick|1|270|-|
+|11|Box|Acrylic sheet|13cm Length, 5cm Breadth, 8cm Thickness & 4.9cm Depth |1|270|-|
+|12|Base|Wood|Square wood of 30cm side  & 3cm thick|1|214|-|
+|13|Nuts and Bolts|Metal|-|12 of M6- 4, M8-2, M10-2|180|-|
+|14|Wires|-|-|3wires of 1m long|90|-|
+|15|-|-|-|-|-|4263|
