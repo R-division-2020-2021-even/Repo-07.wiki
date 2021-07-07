@@ -22,7 +22,7 @@
 |10|Cylindrical disc|Acrylic sheet|15cm diameter & 2cm thick|1|270|-|
 |11|Box|Acrylic sheet|13cm Length, 5cm Breadth, 8cm Thickness & 4.9cm Depth |1|270|-|
 |12|Base|Wood|Square wood of 30cm side  & 3cm thick|1|214|-|
-|13|Nuts and Bolts|Metal|-|12 of M6- 4, M8-2, M10-2|180|-|
+|13|Nuts and Bolts|Metal|-|12 of M6- 4, M8-4, M10-4|180|-|
 |14|Wires|-|-|3wires of 1m long|90|-|
 |15|-|-|-|-|-|4263|
 
