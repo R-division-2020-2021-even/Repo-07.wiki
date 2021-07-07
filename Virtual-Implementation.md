@@ -3,7 +3,7 @@
 |SL.NO|Parts Name|Material with which it is made|Specifications|Quantity required|cost in Rs|Total cost in Rs|
 |-----|---------|------------------------------|--------------|-----------------|----|----------|
 |1|Dc geared motor|-|10 rpm at 12V|1|200|-|
-|2|Servo motor|-|SG90 of 12V|2|706|-|
+|2|Servo motor|-|SG90 of 5V|2|706|-|
 |3|L clamps|Metal|-|2|474|-|
 |4|Aurdino|-|UNO R3|1|780|-|
 |5|IR sensor|-|-|1|80|-|
