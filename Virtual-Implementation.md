@@ -1,5 +1,11 @@
 # 1.3D MODEL
 ![](https://xp.io/storage/1B5q4Pqw.png)
+![](https://xp.io/storage/1B7dM9kg.png)
+![](https://xp.io/storage/1B7gAcNk.png)
+![](https://xp.io/storage/1B7jkyGn.png)
+![](https://xp.io/storage/1B7l3WXR.png)
+![](https://xp.io/storage/1B7o4vTV.png)
+![](https://xp.io/storage/1B7pVYK7.png)
 
 # 2.MOTOR AND BATTERY SIZING
 
