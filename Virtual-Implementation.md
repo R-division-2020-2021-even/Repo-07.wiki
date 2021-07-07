@@ -17,3 +17,7 @@
 |13|Nuts and Bolts|Metal|-|12 of M6- 4, M8-2, M10-2|180|-|
 |14|Wires|-|-|3wires of 1m long|90|-|
 |15|-|-|-|-|-|4263|
+
+# FLOW CHART
+![](https://xp.io/storage/1B4bZshH.jpg)
+![](https://xp.io/storage/1B44W1f7.jpg)
