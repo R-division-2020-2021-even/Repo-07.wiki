@@ -1,4 +1,12 @@
-# BILL OF MATERIALS
+# 1.3D MODEL
+![](https://xp.io/storage/1B5q4Pqw.png)
+
+# 2.MOTOR AND BATTERY SIZING
+
+![](https://xp.io/storage/1B59sQ76.png)
+![](https://xp.io/storage/1B5GfRki.png)
+
+# 3.BILL OF MATERIALS
 ## Jaltarang bot
 |SL.NO|Parts Name|Material with which it is made|Specifications|Quantity required|cost in Rs|Total cost in Rs|
 |-----|---------|------------------------------|--------------|-----------------|----|----------|
@@ -18,6 +26,6 @@
 |14|Wires|-|-|3wires of 1m long|90|-|
 |15|-|-|-|-|-|4263|
 
-# FLOW CHART
+# 4.FLOW CHART
 ![](https://xp.io/storage/1B4bZshH.jpg)
 ![](https://xp.io/storage/1B44W1f7.jpg)
