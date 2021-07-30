@@ -20,3 +20,6 @@ https://github.com/R-division-2020-2021-even/Repo-07/blob/72873a70dbb5cbff3886ec
 
 ## Body part
 https://github.com/R-division-2020-2021-even/Repo-07/blob/ec0d659d4011ca5f511a79c6d939a3c233b6451f/Body%20part.iam
+
+## Bowl
+https://github.com/R-division-2020-2021-even/Repo-07/blob/d8653485a77974719d72e4cd990eb93c53b135f0/Bowlcup.ipt
