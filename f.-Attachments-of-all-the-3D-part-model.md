@@ -9,5 +9,8 @@ https://github.com/R-division-2020-2021-even/Repo-07/blob/e43f29eb06d279971e9e58
 ## Arm
 https://github.com/R-division-2020-2021-even/Repo-07/blob/2d255dc78f57983462f28ab6548777331ad3c061/arm.ipt
 
-## Armscrew
+## Arm screw
 https://github.com/R-division-2020-2021-even/Repo-07/blob/aa72fece136387438198ef5434c41142d2575de1/armscrew.ipt
+
+## Arm screw 1
+https://github.com/R-division-2020-2021-even/Repo-07/blob/d03759a2ef75f101f03d72dee110c824fb558364/armscrew1.ipt
