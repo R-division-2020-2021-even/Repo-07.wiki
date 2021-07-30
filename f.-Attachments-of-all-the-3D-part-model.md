@@ -32,3 +32,6 @@ https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d
 
 ## Clamp 2
 https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d15a545f398694d098c/clamp2.ipt
+
+## Cuptable 1
+https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d15a545f398694d098c/Cuptable1.ipt
