@@ -41,3 +41,6 @@ https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d
 
 ## Servo motor
 https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d15a545f398694d098c/Servo%20Motor%20SG90.0001.ipt
+
+## Disc 2
+https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d15a545f398694d098c/disc2.ipt
