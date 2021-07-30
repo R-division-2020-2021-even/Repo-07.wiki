@@ -53,3 +53,6 @@ https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d
 
 ## Nut m10*40
 https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d15a545f398694d098c/screw%20m10x40.ipt
+
+## nut m10
+https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d15a545f398694d098c/nut%20m10.ipt
