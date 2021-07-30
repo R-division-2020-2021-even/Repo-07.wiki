@@ -50,3 +50,6 @@ https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d
 
 ## Horn
 https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d15a545f398694d098c/horn.0001.ipt
+
+## Nut m10*40
+https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d15a545f398694d098c/screw%20m10x40.ipt
