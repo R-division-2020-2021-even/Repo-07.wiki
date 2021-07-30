@@ -5,3 +5,6 @@ https://github.com/R-division-2020-2021-even/Repo-07/blob/67010cf1a1b878d783c56e
 
 ## Arduino Uno
 https://github.com/R-division-2020-2021-even/Repo-07/blob/e43f29eb06d279971e9e58eb212e2e2b5db3c363/ardino.ipt
+
+## Arm
+https://github.com/R-division-2020-2021-even/Repo-07/blob/2d255dc78f57983462f28ab6548777331ad3c061/arm.ipt
