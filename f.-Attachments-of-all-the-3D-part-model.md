@@ -59,3 +59,7 @@ https://github.com/R-division-2020-2021-even/Repo-07/blob/c764b029f9a3eb75f7311d
 
 ## Body part
 https://github.com/R-division-2020-2021-even/Repo-07/blob/ec0d659d4011ca5f511a79c6d939a3c233b6451f/Body%20part.iam
+
+## Jaltarang bot
+https://github.com/R-division-2020-2021-even/Repo-07/blob/45afb0fee6a0e8f6019cb725743ac2c642806ecb/JALTARANG_BOT.iam
+
