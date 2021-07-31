@@ -1,5 +1,5 @@
 # ENGINEERING EXPLORATION
-# Welcome to Team-7 wiki!!
+# Welcome to Repo-07 wiki!!
 ***
 ![](https://xp.io/storage/2bVRteDt.png)
 ***
